@@ -1,0 +1,11 @@
+node_modules
+dist
+dist-ssr
+coverage
+.vitest
+*.local
+.DS_Store
+*.log
+.vscode/*
+!.vscode/extensions.json
+ROTEIRO.md
